@@ -2,10 +2,10 @@
 
 # 👋 Hola, soy Sergio Ibáñez
 
-### SysAdmin · DevOps & Cloud · Monitoring
+### SysAdmin · Monitoring · NOC/SOC · DevOps & Cloud
 
 *Administrador de Sistemas con experiencia en entornos corporativos Windows/Linux,*
-*evolucionando hacia DevOps & Cloud con Azure, Terraform y Kubernetes.*
+*con interés en roles de Administración de Sistemas, Monitorización, NOC/SOC y DevOps & Cloud*
 
 [![Blog](https://img.shields.io/badge/Blog-sergioib94.github.io-0a0a0a?style=for-the-badge&logo=jekyll&logoColor=white)](https://sergioib94.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Sergio_Ibáñez-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sergio-ibañez-nuñez)
@@ -35,10 +35,9 @@
 
 **Monitorización**
 
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
-![Zabbix](https://img.shields.io/badge/Zabbix-CC0000?style=flat-square&logo=zabbix&logoColor=white)
-![Nagios](https://img.shields.io/badge/Nagios-EE0000?style=flat-square&logo=nagios&logoColor=white)
+[![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)](https://sergioib94.github.io/sistemas/monitorización/2024/04/11/Monitorización-de-servidores-con-grafana.html)
+[![Zabbix](https://img.shields.io/badge/Zabbix-CC0000?style=flat-square&logo=zabbix&logoColor=white)](https://sergioib94.github.io/sistemas/monitorización/2025/05/01/Instalacion-configuracion-y-monitoreo-zabbix.html)
+[![Nagios](https://img.shields.io/badge/Nagios-EE0000?style=flat-square&logo=nagios&logoColor=white)](https://sergioib94.github.io/monitorización/nagios/2026/02/05/Introduccion-a-Nagios-Core.html)
 
 **CI/CD & Scripting**
 
