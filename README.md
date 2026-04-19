@@ -96,7 +96,7 @@
 
 ¿Tienes un proyecto interesante o quieres hablar sobre sistemas y DevOps?
 
-[![Email](https://img.shields.io/badge/Email-sergio.ib309@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sergio.ib309@gmail.com)
+[![Email](https://img.shields.io/badge/Email-sergio.ib309@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&to=sergio.ib309@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectar-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sergio-ibañez-nuñez)
 [![Blog](https://img.shields.io/badge/Blog-Leer_posts-0a0a0a?style=for-the-badge&logo=jekyll&logoColor=white)](https://sergioib94.github.io)
 
