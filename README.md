@@ -7,6 +7,9 @@
 *Administrador de Sistemas con experiencia en entornos corporativos Windows/Linux,*
 *evolucionando hacia DevOps & Cloud con Azure, Terraform y Kubernetes.*
 
+[![Blog](https://img.shields.io/badge/Blog-sergioib94.github.io-0a0a0a?style=for-the-badge&logo=jekyll&logoColor=white)](https://sergioib94.github.io)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Sergio_Ibáñez-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sergio-ibañez-nuñez)
+
 </div>
 
 ---
