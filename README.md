@@ -19,7 +19,7 @@
 **Sistemas & OS**
 
 ![Windows Server](https://img.shields.io/badge/Windows_Server-0078D6?style=flat-square&logo=windows&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux_Debian/Ubuntu-FCC624?style=flat-square&logo=linux&logoColor=black)(https://sergioib94.github.io/categories/#linux)
+[![Linux](https://img.shields.io/badge/Linux_Debian/Ubuntu-FCC624?style=flat-square&logo=linux&logoColor=black)](https://sergioib94.github.io/categories/#linux)
 
 **Cloud & IaC**
 
