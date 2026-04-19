@@ -1,16 +1,106 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**sergioib94/sergioib94** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 👋 Hola, soy Sergio Ibáñez
 
-Here are some ideas to get you started:
+### SysAdmin · DevOps & Cloud · Monitoring
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+*Administrador de Sistemas con experiencia en entornos corporativos Windows/Linux,*
+*evolucionando hacia DevOps & Cloud con Azure, Terraform y Kubernetes.*
+
+</div>
+
+---
+
+## 🧰 Stack Tecnológico
+
+**Sistemas & OS**
+
+![Windows Server](https://img.shields.io/badge/Windows_Server-0078D6?style=flat-square&logo=windows&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux_Debian/Ubuntu-FCC624?style=flat-square&logo=linux&logoColor=black)
+
+**Cloud & IaC**
+
+![Azure](https://img.shields.io/badge/Microsoft_Azure-0089D6?style=flat-square&logo=microsoft-azure&logoColor=white)
+![AWS](https://img.shields.io/badge/Amazon_AWS-FF9900?style=flat-square&logo=amazon-aws&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
+![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white)
+
+**Contenedores & Orquestación**
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+
+**Monitorización**
+
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
+![Zabbix](https://img.shields.io/badge/Zabbix-CC0000?style=flat-square&logo=zabbix&logoColor=white)
+![Nagios](https://img.shields.io/badge/Nagios-EE0000?style=flat-square&logo=nagios&logoColor=white)
+
+**CI/CD & Scripting**
+
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnu-bash&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+
+**Directorio & Redes**
+
+![Active Directory](https://img.shields.io/badge/Active_Directory-0078D4?style=flat-square&logo=microsoft&logoColor=white)
+![VPN](https://img.shields.io/badge/VPN_OpenVPN/WireGuard-88171A?style=flat-square&logo=openvpn&logoColor=white)
+
+---
+
+## 🏅 Certificaciones
+
+| Certificación | Entidad |
+|---|---|
+| ITIL v4 Foundation | PeopleCert |
+| AZ-104 Microsoft Azure Administrator *(en progreso)* | Microsoft |
+| AZ-500 Azure Security *(en progreso)* | Microsoft |
+| Terraform: Arquitectura y ejecución de proyectos | OpenWebinars |
+| Ansible: Aprovisionamiento y despliegue automatizado | OpenWebinars |
+| Kubernetes: Creación y despliegue de contenedores | OpenWebinars |
+| Monitorización con Grafana y Prometheus | OpenWebinars |
+
+---
+
+## 📂 Proyectos destacados
+
+| Proyecto | Descripción | Stack |
+|---|---|---|
+| [🌐 Blog Técnico](https://sergioib94.github.io) | Blog con pipeline CI/CD — push a main despliega automáticamente | Jekyll · GitHub Actions |
+| [☁️ IaC Multicloud](https://github.com/sergioib94) | Infraestructura como código en Azure y AWS | Terraform |
+| [📊 Monitorización](https://github.com/sergioib94) | Stack de monitorización completo con alertas | Grafana · Prometheus · Zabbix |
+| [🔒 VPN Site-to-Site](https://github.com/sergioib94) | Laboratorio de VPN entre dos redes con SoftEther | Linux · SoftEther |
+
+---
+
+## 📈 GitHub Stats
+
+<div align="center">
+
+![Sergio's GitHub stats](https://github-readme-stats.vercel.app/api?username=sergioib94&show_icons=true&theme=dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sergioib94&layout=compact&theme=dark&hide_border=true&bg_color=0d1117&title_color=58a6ff)
+
+</div>
+
+---
+
+## 📬 Contacto
+
+<div align="center">
+
+¿Tienes un proyecto interesante o quieres hablar sobre sistemas y DevOps?
+
+[![Email](https://img.shields.io/badge/Email-sergio.ib309@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sergio.ib309@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectar-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sergio-ibañez-nuñez)
+[![Blog](https://img.shields.io/badge/Blog-Leer_posts-0a0a0a?style=for-the-badge&logo=jekyll&logoColor=white)](https://sergioib94.github.io)
+
+</div>
+
+---
+
+<div align="center">
+<sub>⚡ Documentando el camino de SysAdmin a DevOps & Cloud</sub>
+</div>
