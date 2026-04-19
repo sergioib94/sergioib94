@@ -73,7 +73,7 @@
 |---|---|---|
 | [🌐 Blog Técnico](https://sergioib94.github.io) | Blog con pipeline CI/CD — push a main despliega automáticamente | Jekyll · GitHub Actions |
 | [☁️ IaC Multicloud](https://github.com/sergioib94) | Infraestructura como código en Azure y AWS | Terraform |
-| [📊 Monitorización](https://github.com/sergioib94) | Stack de monitorización completo con alertas | Grafana · Prometheus · Zabbix |
+| [📊 Monitorización](https://sergioib94.github.io/sistemas/monitorización/2024/04/11/Monitorización-de-servidores-con-grafana.html) | Stack de monitorización completo con alertas | Grafana · Prometheus · Zabbix |
 | [🔒 VPN Site-to-Site](https://sergioib94.github.io/seguridad/redes/linux/2026/01/26/SoftEther-VPN.html) | Laboratorio de VPN entre dos redes con SoftEther | Linux · SoftEther |
 
 ---
