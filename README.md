@@ -48,7 +48,6 @@
 **Directorio & Redes**
 
 [![Active Directory](https://img.shields.io/badge/Active_Directory-0078D4?style=flat-square&logo=microsoft&logoColor=white)](https://sergioib94.github.io/sistemas/apuntes/2021/05/23/Active-directory.html)
-![VPN](https://img.shields.io/badge/VPN_OpenVPN/WireGuard-88171A?style=flat-square&logo=openvpn&logoColor=white)
 
 ---
 
@@ -57,12 +56,12 @@
 | Certificación | Entidad |
 |---|---|
 | ITIL v4 Foundation | PeopleCert |
-| AZ-104 Microsoft Azure Administrator *(en progreso)* | Microsoft |
-| AZ-500 Azure Security *(en progreso)* | Microsoft |
+| AZ-104 Microsoft Azure Administrator *(en progreso)* | Microsoft / OpenWebinars |
 | Terraform: Arquitectura y ejecución de proyectos | OpenWebinars |
 | Ansible: Aprovisionamiento y despliegue automatizado | OpenWebinars |
 | Kubernetes: Creación y despliegue de contenedores | OpenWebinars |
 | Monitorización con Grafana y Prometheus | OpenWebinars |
+| Jenkins: Pipelines y herramientas | OpenWebinars |
 
 ---
 
