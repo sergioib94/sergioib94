@@ -23,7 +23,7 @@
 
 **Cloud & IaC**
 
-<!--![Azure](https://img.shields.io/badge/Microsoft_Azure-0089D6?style=flat-square&logo=microsoft-azure&logoColor=white)-->
+![Azure](https://img.shields.io/badge/Microsoft_Azure-0089D6?style=flat-square&logo=microsoft-azure&logoColor=white)
 [![AWS](https://img.shields.io/badge/Amazon_AWS-FF9900?style=flat-square&logo=amazon-aws&logoColor=white)](https://sergioib94.github.io/apuntes/cloud/aws/2025/12/10/AWS-dede-0-(I)-introduccion-a-los-servicios-de-almacenamiento.html)
 [![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)](https://sergioib94.github.io/devops/infraestructura/terraform/2025/07/12/Introduccion-a-Terraform.html)
 <!--![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white)-->
@@ -36,12 +36,14 @@
 **Monitorización**
 
 [![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)](https://sergioib94.github.io/sistemas/monitorización/2024/04/11/Monitorización-de-servidores-con-grafana.html)
+[![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)](https://sergioib94.github.io/sistemas/monitorizaci%C3%B3n/2024/04/11/Monitorizaci%C3%B3n-de-servidores-con-grafana.html)
 [![Zabbix](https://img.shields.io/badge/Zabbix-CC0000?style=flat-square&logo=zabbix&logoColor=white)](https://sergioib94.github.io/sistemas/monitorización/2025/05/01/Instalacion-configuracion-y-monitoreo-zabbix.html)
 [![Nagios](https://img.shields.io/badge/Nagios-EE0000?style=flat-square&logo=nagios&logoColor=white)](https://sergioib94.github.io/monitorización/nagios/2026/02/05/Introduccion-a-Nagios-Core.html)
 
-<!--**CI/CD & Scripting**
+**CI/CD & Scripting**
 
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white)
+[![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white)](https://github.com/sergioib94/sergioib94.github.io)
+<!--![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnu-bash&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnu-bash&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)-->
 
