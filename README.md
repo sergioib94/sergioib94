@@ -24,7 +24,7 @@
 
 **Monitorización, Contenedores & Automatización**
 
-[![Zabbix](https://img.shields.io/badge/Zabbix-CC0000?style=flat-square&logo=zabbix&logoColor=white)](https://sergioib94.github.io/sistemas/monitorización/2025/05/01/Instalacion-configuracion-y-monitoreo-zabbix.html)
+[![Zabbix](https://img.shields.io/badge/Zabbix-CC0000?style=flat-square&logo=zabbix&logoColor=white)](https://sergioib94.github.io/categories/zabbix/)
 [![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)](https://sergioib94.github.io/sistemas/monitorizaci%C3%B3n/2024/04/11/Monitorizaci%C3%B3n-de-servidores-con-grafana.html)
 [![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)](https://sergioib94.github.io/sistemas/monitorización/2024/04/11/Monitorización-de-servidores-con-grafana.html)
 [![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)](https://sergioib94.github.io/aplicaciones%20web/docker/2021/09/21/Introduccion-a-Docker.html)
@@ -33,7 +33,7 @@
 
 **Cloud & Redes (base / formación)**
 
-[![Azure](https://img.shields.io/badge/Microsoft_Azure-0089D6?style=flat-square&logo=microsoft-azure&logoColor=white)](https://sergioib94.github.io/categories/homelab/)
+[![Azure](https://img.shields.io/badge/Microsoft_Azure-0089D6?style=flat-square&logo=microsoft-azure&logoColor=white)](https://sergioib94.github.io/categories/azure/)
 
 ---
 
