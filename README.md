@@ -34,8 +34,6 @@
 **Cloud & Redes (base / formación)**
 
 [![Azure](https://img.shields.io/badge/Microsoft_Azure-0089D6?style=flat-square&logo=microsoft-azure&logoColor=white)](https://sergioib94.github.io/categories/homelab/)
-#[![AWS](https://img.shields.io/badge/Amazon_AWS-FF9900?style=flat-square&logo=amazon-aws&logoColor=white)](https://sergioib94.github.io/apuntes/cloud/aws/2025/12/10/AWS-dede-0-(I)-introduccion-a-los-servicios-de-almacenamiento.html)
-#[![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)](https://sergioib94.github.io/devops/infraestructura/terraform/2025/07/12/Introduccion-a-Terraform.html)
 
 ---
 
