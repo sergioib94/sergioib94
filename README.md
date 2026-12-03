@@ -20,7 +20,7 @@
 
 ![Windows](https://img.shields.io/badge/Windows_10/11_&_Server-0078D6?style=flat-square&logo=windows&logoColor=white)
 [![Active Directory](https://img.shields.io/badge/Active_Directory-0078D4?style=flat-square&logo=microsoft&logoColor=white)](https://sergioib94.github.io/sistemas/apuntes/2021/05/23/Active-directory.html)
-[![Linux](https://img.shields.io/badge/Linux_Debian/Ubuntu-FCC624?style=flat-square&logo=linux&logoColor=black)](https://sergioib94.github.io/categories/#linux)
+[![Linux](https://img.shields.io/badge/Linux_Debian/Ubuntu-FCC624?style=flat-square&logo=linux&logoColor=black)](https://sergioib94.github.io/categories/linux/)
 
 **Monitorización, Contenedores & Automatización**
 
